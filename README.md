@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🎓 BDIC 大三下学期资料库
+# 🎓 BDIC 大三下及大四学期资料库
 **课程资料、复习指南与资源共享**
 
 [![University](https://img.shields.io/badge/UCD-BJUT-blue?style=flat-square)](https://www.ucd.ie/)
